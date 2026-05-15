@@ -38,7 +38,7 @@ print("Manoj\r  khatri")
 
 
 #4. \ ==> j ho tei bujhauna 
-print('What\'s up')
-print("He said, \"He is learning Python\"")
+# print('What\'s up')
+# print("He said, \"He is learning Python\"")
 
-print("Nepal\\\India\\China\Japan") [Bujhna lai]
+# print("Nepal\\\India\\China\Japan") #[Bujhna lai]

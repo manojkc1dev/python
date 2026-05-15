@@ -96,7 +96,7 @@ print(list)
 
 #c. find second and 2nd last element of list
 
-num.count
+# num.count
 
 #d. find length of list. 
 #d. ["orange", "watermelon"] add this list in that list.
